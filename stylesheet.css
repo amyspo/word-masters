@@ -1,0 +1,132 @@
+:root {
+    font-family:'Courier New', Courier, monospace;
+}
+
+h1 {
+    text-align: center;
+}
+
+hr {
+    width: 300px;
+    border-color: black;
+}
+
+input {
+    height: 1.5em;
+    width: 1.5em;
+    border-radius: 0;
+    margin: 8px 1px;
+    padding: 2px 2px;
+    border-color: rgb(202, 201, 201);
+    border-style: solid;
+    text-align: center;
+    font-size: 1.7em;
+    text-transform: uppercase;
+}
+
+input:hover {
+    cursor: default;
+}
+
+input:focus, input:focus-visible {
+    text-align: center;
+    outline: none;
+    caret-color: transparent;
+}
+
+.all-words {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.locked-in {
+    color: white;
+    background-color: grey;
+}
+
+.almost-right {
+    color: white;
+    background-color: rgb(218, 166, 61);
+}
+
+.right-on {
+    color: white;
+    background-color: rgb(1, 88, 1);
+}
+
+.hidden {
+    display: none;
+}
+
+#loader-wrapper {
+    position: fixed;
+    left: 49%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    animation: spin 1.0s infinite linear;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rainbow {
+    100%,
+    0% {
+      color: rgb(255, 0, 0);
+    }
+    8% {
+      color: rgb(255, 127, 0);
+    }
+    16% {
+      color: rgb(255, 255, 0);
+    }
+    25% {
+      color: rgb(127, 255, 0);
+    }
+    33% {
+      color: rgb(0, 255, 0);
+    }
+    41% {
+      color: rgb(0, 255, 127);
+    }
+    50% {
+      color: rgb(0, 255, 255);
+    }
+    58% {
+      color: rgb(0, 127, 255);
+    }
+    66% {
+      color: rgb(0, 0, 255);
+    }
+    75% {
+      color: rgb(127, 0, 255);
+    }
+    83% {
+      color: rgb(255, 0, 255);
+    }
+    91% {
+      color: rgb(255, 0, 127);
+    }
+  }
+
+.rainbow-boi {
+    animation: rainbow 4s infinite linear;
+}
+
+.wrong {
+    animation: flashred 1s linear;
+}
+
+@keyframes flashred {
+    0% {
+      border-color: rgb(255, 0, 0);
+    }
+    100% {
+      border-color: rgb(202, 201, 201);
+    }
+}
